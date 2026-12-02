@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "流量计招投标商机查询"
+display_name_en: "Flow Meter Tender Opportunity Search"
+short_description: "发现流量计招投标线索并依据公告核验"
+description: "查询流量计招投标公告，区分流量计整机、配件和运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $flow-meter-procurement-radar 查找流量计招投标线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天流量计采购公告，先看第1页。"
+  - "查江苏流量计项目，区分流量计供货、系统项目和校准服务。"
+  - "分析近6个月流量计采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide flow meter procurement notices from the past 30 days, starting with page one."
+  - "Find flow meter projects in Jiangsu, distinguishing meter supply, system projects and calibration services."
+  - "Analyze the regional distribution of flow meter procurement notices over six months, stating sample limits."
+interface:
+  display_name: "流量计招投标商机查询"
+  short_description: "发现流量计招投标线索并依据公告核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $flow-meter-procurement-radar 查找流量计招投标线索。"
